@@ -111,7 +111,11 @@ def get_summary_by_title(title: str) -> str:
             if book['title'] == title:
                 return f"Short description of the book: {book['description']}"
 
+from web import App
 
 if __name__ == '__main__':
-    print(recom_title_book("I would like a book about an authoritarian regime."))
-    print(recom_book_with_summary("I would like a book about an authoritarian regime."))
+    times = 0
+    app = App()
+    app.page_layout()
+    # run() method can get a bool variable for enabling the openai embedding
+    app.run()
